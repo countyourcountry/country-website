@@ -4,7 +4,7 @@ import {
 } from './offer-schema.js';
 
 // Paste the Google Apps Script web app URL (ends in /exec) here.
-const ENDPOINT = '';
+const ENDPOINT = 'https://script.google.com/macros/s/AKfycbwTdhcYFRIeyVelmyVA7K9aSt5LHLDB0xiPWp50VH8eiNOmAXM6dRywWZx35KO6Cpk-/exec';
 const CONTACT_EMAIL = 'info@countyourcountry.com';
 const MAX_MB = 8;
 const STORE_KEY = 'country-partner-draft-v1';
