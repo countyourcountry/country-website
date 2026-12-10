@@ -1,7 +1,7 @@
 import {
   STEPS, FIELDS, isVisible, validate, normalize, previewModel, renderOfferCard, escapeHtml as esc, FILE_FIELDS,
   COMMERCIAL, REPORTING, benefitSummary,
-} from './offer-schema.js';
+} from './offer-schema.js?v=2';
 
 // Paste the Google Apps Script web app URL (ends in /exec) here.
 const ENDPOINT = 'https://script.google.com/macros/s/AKfycbwTdhcYFRIeyVelmyVA7K9aSt5LHLDB0xiPWp50VH8eiNOmAXM6dRywWZx35KO6Cpk-/exec';
